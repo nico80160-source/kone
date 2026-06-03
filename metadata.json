@@ -1,0 +1,8 @@
+{
+  "name": "Kone Portfolio",
+  "description": "資深系統架構師與專案經理 Kone 的個人現代作品集，搭載 AI 職涯暨系統架構顧問助理",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
